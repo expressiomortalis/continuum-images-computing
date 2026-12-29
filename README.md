@@ -124,6 +124,7 @@ Pictures used on the event cards of [The Continuum Library](https://expressiomor
 | COMP-2590-2.webp | Alan Kay with a model of his dream computer, the Dynabook | [Marcin Wichary, Wikimedia Commons, CC BY 2.0](https://commons.wikimedia.org/wiki/File:Alan_Kay_and_the_prototype_of_the_Dynabook_(3009206205).jpg) |
 | COMP-2620-1.webp | Cerf and Kahn receive a medal in 2005 | [Paul Morse, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:CerfKahnMedalOfFreedom.jpg) |
 | COMP-2620-2.webp | The van that joined different networks in tests | [SRI International, Wikimedia Commons, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:SRI_Packet_Radio_Van.jpg) |
+| COMP-2630-1.webp | Codes as we see them, and as a scanner sees them | [Hans Haase, Wikimedia Commons, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:GTIN_Barcodes_of_coke_bottles_-_what_you_see_and_what_the_barcode_scanner_see_2_IMG_2908_2913_2919.JPG) |
 | COMP-2650-1.webp | An Altair 8800 | [Todd Dailey, Wikimedia Commons, CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:Altair_8800_at_the_Computer_History_Museum,_cropped.jpg) |
 | COMP-2650-2.webp | An advert from May 1975 | [MITS staff, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Altair_Computer_Ad_May_1975.jpg) |
 | COMP-2680-1.webp | Early business cards of the founders | [KingTheD, Wikimedia Commons, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Bill_Gates_and_Paul_Allen_Business_Cards.jpg) |
